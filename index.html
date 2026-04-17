@@ -1,4 +1,34 @@
 <!DOCTYPE html>
 <html>
-  <button type="button" onclick="window.location.href='https://example.com'">Go to Website</button>
+<head>
+  <style>
+    /* We hide the div by default */
+    #myContent {
+      display: none;
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <button type="button" onclick="showDiv()">Reveal Secret Div</button>
+
+  <div id="myContent">
+    Random thigny
+  </div>
+
+  <script>
+    function showDiv() {
+      // Find the element by its ID
+      var x = document.getElementById("myContent");
+      
+      // Change the display style from "none" to "block"
+      x.style.display = "block";
+    }
+  </script>
+
+</body>
 </html>
